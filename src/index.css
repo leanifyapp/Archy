@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  @apply bg-slate-950 text-slate-100;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { @apply bg-slate-900; }
+::-webkit-scrollbar-thumb { @apply bg-slate-600 rounded; }
+
+/* React Flow overrides */
+.react-flow__controls button {
+  @apply bg-slate-800 border-slate-700 text-slate-300 hover:bg-slate-700;
+}
+.react-flow__minimap { @apply bg-slate-900 rounded-lg; }
+.react-flow__background { @apply opacity-20; }
+.react-flow__node { font-family: 'Inter', sans-serif; }
